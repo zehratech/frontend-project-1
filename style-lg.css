@@ -1,0 +1,25 @@
+
+.nav-hamburger{
+    display: none;
+}
+
+.nav-list{
+    display: flex;
+}
+
+.cards {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.matrix-grid{
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.order-box {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.order-info,
+.order-contact {
+  padding: 48px;
+}
